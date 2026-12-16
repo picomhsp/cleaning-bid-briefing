@@ -838,13 +838,14 @@
    ───────────────────────────────────────────────────────────── */
 const CONFIG = {
   endpoint: "",                 // 예: "https://formspree.io/f/abcdwxyz" 또는 Tally/자체 웹훅
-  googleFormUrl: "",            // 예: "https://docs.google.com/forms/d/e/XXXX/viewform"
-  useGoogleForm: false,         // 구글폼을 새 창으로 열어 값만 미리 채우려면 true
-  googleFormFields: {           // 구글폼의 entry ID로 바꿔 주세요(폼 편집 화면의 미리보기 링크에서 확인)
-    biz: "entry.111111111",
-    region: "entry.222222222",
-    size: "entry.333333333",
-    contact: "entry.444444444"
+  googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfeSbrOfp0Uah7NtD-TnqyEdpCgQ77dlVqDQxqRU0X9Hbjfag/viewform",  // [청소입찰브리핑] 무료 주간 입찰 브리핑 신청
+  useGoogleForm: true,          // 구글폼을 새 창으로 열어 값만 미리 채우려면 true
+  googleFormFields: {           // 위 구글폼의 entry ID (2026-12-16 생성 폼 기준)
+    biz: "entry.791648252",     // 주력 업종 (선택) 드롭다운
+    region: "entry.989241916",  // 관심 지역 (선택)
+    size: "entry.275997188",    // 회사 규모 (선택) 드롭다운
+    email: "entry.1109067556",  // 브리핑 받을 이메일
+    kakao: "entry.2099162926"   // 받으실 카톡 ID (선택)
   },
   contactEmail: "hsungpyo17@gmail.com",             // 운영 메일 (비우면 메일 발송 경로를 쓰지 않습니다)
   kakaoChannel: "",             // 예: "@청소입찰브리핑" (비우면 표시하지 않습니다)
@@ -959,9 +960,13 @@ form.addEventListener("submit", async function(event){
       if(map.biz) params.set(map.biz, data.biz);
       if(map.region) params.set(map.region, data.region);
       if(map.size) params.set(map.size, data.size);
-      if(map.contact) params.set(map.contact, data.contact);
+      if(data.contact){
+        const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.contact);
+        if(isEmail && map.email) params.set(map.email, data.contact);
+        else if(!isEmail && map.kakao) params.set(map.kakao, data.contact);
+      }
       window.open(CONFIG.googleFormUrl + "?" + params.toString(), "_blank", "noopener");
-      finish("구글폼이 새 창으로 열렸습니다. 내용을 확인하고 전송 버튼을 눌러 주세요.");
+      finish("구글폼이 새 창으로 열렸습니다. 내용을 확인하고, 필수 동의 2건에 체크한 뒤 전송 버튼을 눌러 주세요.");
     } else if(CONFIG.contactEmail){
       const body = [
         "업종: " + data.biz,
