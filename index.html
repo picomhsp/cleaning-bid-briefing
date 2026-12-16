@@ -9,7 +9,7 @@
   값이 비어 있으면 페이지는 "접수 채널 준비 중"으로 안내하고, 방문자 연락처는
   브라우저에 저장하지 않습니다. (개인정보 최소 수집 원칙)
   구성: 헤드라인 → 이런 분들께 → 매주 받는 것 6항목 → 1호 샘플 미리보기 →
-        가격·비교 → 면책 고지 → 4문항 신청 폼 → FAQ → CTA
+        가격·비교 → 면책 고지 → 5문항 신청 폼 → FAQ → CTA
   ─────────────────────────────────────────────────────────────────────────────
 -->
 <html lang="ko">
@@ -654,8 +654,8 @@
   <section id="signup">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">무료 샘플 신청 · 4문항</span>
-        <h2>업종과 지역만 알려주세요</h2>
+        <span class="eyebrow">무료 샘플 신청 · 5문항</span>
+        <h2>업체명과 업종·지역만 알려주세요</h2>
         <p>1분이면 끝납니다. 신청하시면 <b>이번 주 리포트</b>를 카톡 또는 메일로 보내드립니다. 4주 동안 무료입니다.</p>
       </div>
 
@@ -665,7 +665,14 @@
             <legend class="tiny" style="margin-bottom:14px">* 표시는 필수입니다.</legend>
 
             <div class="field">
-              <label id="lbl-biz">1. 업종 <span style="color:var(--red)">*</span></label>
+              <label for="company">1. 업체명 (또는 담당자명) <span style="color:var(--red)">*</span></label>
+              <input id="company" name="company" type="text" required autocomplete="organization"
+                     placeholder="예: ㈜○○종합청소, 또는 대표자 성함">
+              <p class="hint">리포트 표지에 받는 분으로 적습니다.</p>
+            </div>
+
+            <div class="field">
+              <label id="lbl-biz">2. 업종 <span style="color:var(--red)">*</span></label>
               <div class="radios" role="radiogroup" aria-labelledby="lbl-biz">
                 <label class="radio"><input type="radio" name="biz" value="건축물 일반 청소" required><span>건축물 일반 청소 <small>청사·도서관·체육관·박물관 등</small></span></label>
                 <label class="radio"><input type="radio" name="biz" value="산업설비·공공장소 청소"><span>산업설비·공공장소 청소 <small>공장·설비·도로·공원 등</small></span></label>
@@ -676,14 +683,14 @@
             </div>
 
             <div class="field">
-              <label for="region">2. 주 활동 지역 <span style="color:var(--red)">*</span></label>
+              <label for="region">3. 주 활동 지역 <span style="color:var(--red)">*</span></label>
               <input id="region" name="region" type="text" required autocomplete="address-level2"
                      placeholder="예: 전북 군산시, 익산시">
               <p class="hint">시·군·구 기준으로 <b>2곳까지</b> 적어주세요. 지역제한 판단에 씁니다.</p>
             </div>
 
             <div class="field">
-              <label for="size">3. 회사 규모 (상시 인원) <span style="color:var(--red)">*</span></label>
+              <label for="size">4. 회사 규모 (상시 인원) <span style="color:var(--red)">*</span></label>
               <select id="size" name="size" required>
                 <option value="" selected disabled>선택해 주세요</option>
                 <option value="1~3인">1~3인</option>
@@ -695,7 +702,7 @@
             </div>
 
             <div class="field">
-              <label for="contact">4. 받으실 곳 (카톡 또는 이메일) <span style="color:var(--red)">*</span></label>
+              <label for="contact">5. 받으실 곳 (카톡 또는 이메일) <span style="color:var(--red)">*</span></label>
               <input id="contact" name="contact" type="text" required
                      placeholder="예: clean@example.co.kr 또는 카톡 ID">
               <p class="hint">리포트 발송에만 사용합니다.</p>
@@ -711,7 +718,7 @@
             <div class="field">
               <label class="consent">
                 <input type="checkbox" id="consent-privacy" name="consent_privacy" required>
-                <span>[필수] 무료 샘플 발송을 위해 업종·지역·규모·연락처를 수집하며, 구독 해지 요청 시 즉시 파기하고 제3자에게 제공하지 않음에 동의합니다. <span style="color:var(--red)">*</span></span>
+                <span>[필수] 무료 샘플 발송을 위해 업체명·업종·지역·규모·연락처를 수집하며, 구독 해지 요청 시 즉시 파기하고 제3자에게 제공하지 않음에 동의합니다. <span style="color:var(--red)">*</span></span>
               </label>
               <p class="hint">동의하시면 4주 동안 매주 리포트를 보내드립니다. 회신 한 번으로 언제든 해지되고, 해지 시 연락처는 파기합니다.</p>
             </div>
@@ -745,7 +752,7 @@
           </div>
           <div class="side-card" style="background:var(--brand-soft);border-color:#c3ddd1">
             <h3>바로 물어보시려면</h3>
-            <p class="small" style="margin-bottom:8px">4문항 채우기 전에 궁금한 점이 있으면 아래로 연락 주세요. 영업일 기준 하루 안에 답변드립니다.</p>
+            <p class="small" style="margin-bottom:8px">5문항 채우기 전에 궁금한 점이 있으면 아래로 연락 주세요. 영업일 기준 하루 안에 답변드립니다.</p>
             <p class="small" data-contact-slot>신청 폼으로 문의해 주세요.</p>
           </div>
         </div>
@@ -821,7 +828,7 @@
       출처: 조달청 나라장터 공개데이터 (공공누리 제1유형) — 공개데이터를 정리·요약해 제공합니다.<br>
       저희는 정보를 정리해 드리는 서비스입니다. 참가 신청·투찰·계약(입찰 대리)을 대신하지 않고, 투찰가 자문·낙찰 보장을 하지 않습니다.
       모든 금액과 자격은 공고 원문 확인이 기준이며, 수집 시점의 정보는 정정·취소될 수 있습니다.<br>
-      개인정보(업종·지역·규모·연락처)는 리포트 발송 목적으로만 이용하고 제3자에게 제공하지 않으며, 해지 요청 시 즉시 파기합니다.
+      개인정보(업체명·업종·지역·규모·연락처)는 리포트 발송 목적으로만 이용하고 제3자에게 제공하지 않으며, 해지 요청 시 즉시 파기합니다.
       유료 전환 시 미발행 잔여 주차는 일할 환불, 위약금 없음. · © 2026 청소·시설관리 입찰 브리핑
     </div>
   </div>
@@ -841,6 +848,7 @@ const CONFIG = {
   googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfeSbrOfp0Uah7NtD-TnqyEdpCgQ77dlVqDQxqRU0X9Hbjfag/viewform",  // [청소입찰브리핑] 무료 주간 입찰 브리핑 신청
   useGoogleForm: true,          // 구글폼을 새 창으로 열어 값만 미리 채우려면 true
   googleFormFields: {           // 위 구글폼의 entry ID (2026-12-16 생성 폼 기준)
+    company: "entry.1197568773", // 업체명 (또는 담당자명) · 폼에서 필수
     biz: "entry.791648252",     // 주력 업종 (선택) 드롭다운
     region: "entry.989241916",  // 관심 지역 (선택)
     size: "entry.275997188",    // 회사 규모 (선택) 드롭다운
@@ -876,6 +884,7 @@ function collect(){
   const consentService = document.getElementById("consent-service").checked;
   const consentPrivacy = document.getElementById("consent-privacy").checked;
   return {
+    company: document.getElementById("company").value.trim(),
     biz: biz ? biz.value : "",
     region: document.getElementById("region").value.trim(),
     size: document.getElementById("size").value,
@@ -889,19 +898,21 @@ function collect(){
 }
 
 function validate(data){
-  if(!data.biz) return "1번 업종을 선택해 주세요.";
-  if(!data.region) return "2번 활동 지역을 적어주세요. (예: 전북 군산시, 익산시)";
-  if(!data.size) return "3번 회사 규모를 선택해 주세요.";
-  if(!data.contact) return "4번 받으실 곳(카톡 또는 이메일)을 적어주세요.";
+  const at = function(id){ return document.getElementById(id); };
+  if(!data.company) return {msg:"1번 업체명(또는 담당자명)을 적어주세요.", el: at("company")};
+  if(!data.biz) return {msg:"2번 업종을 선택해 주세요.", el: form.querySelector('input[name="biz"]')};
+  if(!data.region) return {msg:"3번 활동 지역을 적어주세요. (예: 전북 군산시, 익산시)", el: at("region")};
+  if(!data.size) return {msg:"4번 회사 규모를 선택해 주세요.", el: at("size")};
+  if(!data.contact) return {msg:"5번 받으실 곳(카톡 또는 이메일)을 적어주세요.", el: at("contact")};
   const looksLikeEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.contact);
   const looksLikeKakao = data.contact.replace(/\s/g,"").length >= 3;
-  if(!looksLikeEmail && !looksLikeKakao) return "4번은 이메일 주소 또는 카톡 ID로 적어주세요.";
-  if(!data.consent_service) return "[필수] 정보 서비스 이용·낙찰 미보장 안내에 동의해 주세요.";
-  if(!data.consent_privacy) return "[필수] 개인정보 수집·이용(발송 목적·해지 시 파기·제3자 미제공)에 동의해 주세요.";
-  return "";
+  if(!looksLikeEmail && !looksLikeKakao) return {msg:"5번은 이메일 주소 또는 카톡 ID로 적어주세요.", el: at("contact")};
+  if(!data.consent_service) return {msg:"[필수] 정보 서비스 이용·낙찰 미보장 안내에 동의해 주세요.", el: at("consent-service")};
+  if(!data.consent_privacy) return {msg:"[필수] 개인정보 수집·이용(발송 목적·해지 시 파기·제3자 미제공)에 동의해 주세요.", el: at("consent-privacy")};
+  return null;
 }
 
-/* 새로고침 대비 임시 보관 — 개인 연락처(4번)와 메모는 저장하지 않습니다 */
+/* 새로고침 대비 임시 보관 — 업체명(1번)·받으실 곳(5번)은 저장하지 않습니다 */
 (function restoreDraft(){
   try{
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
@@ -931,14 +942,8 @@ form.addEventListener("submit", async function(event){
   const data = collect();
   const problem = validate(data);
   if(problem){
-    showStatus("err", problem);
-    const firstField = problem.indexOf("미보장") >= 0 ? document.getElementById("consent-service")
-      : problem.indexOf("개인정보") >= 0 ? document.getElementById("consent-privacy")
-      : problem.indexOf("1번") >= 0 ? form.querySelector('input[name="biz"]')
-      : problem.indexOf("2번") >= 0 ? document.getElementById("region")
-      : problem.indexOf("3번") >= 0 ? document.getElementById("size")
-      : document.getElementById("contact");
-    if(firstField && firstField.focus) firstField.focus();
+    showStatus("err", problem.msg);
+    if(problem.el && problem.el.focus) problem.el.focus();
     return;
   }
 
@@ -957,6 +962,7 @@ form.addEventListener("submit", async function(event){
     } else if(CONFIG.useGoogleForm && CONFIG.googleFormUrl){
       const params = new URLSearchParams();
       const map = CONFIG.googleFormFields;
+      if(map.company) params.set(map.company, data.company);
       if(map.biz) params.set(map.biz, data.biz);
       if(map.region) params.set(map.region, data.region);
       if(map.size) params.set(map.size, data.size);
@@ -969,6 +975,7 @@ form.addEventListener("submit", async function(event){
       finish("구글폼이 새 창으로 열렸습니다. 내용을 확인하고, 필수 동의 2건에 체크한 뒤 전송 버튼을 눌러 주세요.");
     } else if(CONFIG.contactEmail){
       const body = [
+        "업체명: " + data.company,
         "업종: " + data.biz,
         "활동 지역: " + data.region,
         "회사 규모: " + data.size,
