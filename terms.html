@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<!--
+  ─────────────────────────────────────────────────────────────────────────────
+  청소·시설관리 입찰 주간 브리핑 · 이용약관 / 환불규정 / 개인정보처리방침 (단일 파일)
+
+  · index.html 과 같은 폴더에 두면 상대 링크(index.html ↔ terms.html)로 그대로 동작합니다.
+  · 스타일은 index.html 과 같은 색·글꼴·버튼·머리글·바닥글을 씁니다. (외부 CSS·스크립트 없음)
+  · [사업자 정보 자리] 표시가 붙은 곳은 사업자등록증 발급 후 확정값으로 교체합니다.
+  ─────────────────────────────────────────────────────────────────────────────
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이용약관 · 환불규정 · 개인정보처리방침 — 청소·시설관리 입찰 주간 브리핑</title>
+<meta name="description" content="청소·시설관리 입찰 주간 브리핑의 구독 이용약관, 무료 체험·유료 전환·해지 및 환불 규정, 저작권과 무단 공유·재배포 금지, 개인정보처리방침을 안내합니다.">
+<link rel="canonical" href="https://picomhsp.github.io/cleaning-bid-briefing/terms.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://picomhsp.github.io/cleaning-bid-briefing/terms.html">
+<meta property="og:site_name" content="청소·시설관리 입찰 주간 브리핑">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="이용약관 · 환불규정 · 개인정보처리방침 — 청소·시설관리 입찰 주간 브리핑">
+<meta property="og:description" content="첫 4주 무료 · 해지 위약금 없음 · 미발행 잔여 주차 일할 환불 · 리포트 무단 공유·재배포 금지.">
+<meta name="theme-color" content="#0f3d33">
+<style>
+  :root{
+    --paper:#f7f5ef;
+    --paper-2:#efece2;
+    --card:#fffefb;
+    --ink:#16211d;
+    --ink-2:#4b5750;
+    --ink-3:#79847d;
+    --line:#ddd8cb;
+    --brand:#0f3d33;
+    --brand-2:#14614f;
+    --brand-soft:#e4f0ea;
+    --amber:#a9611a;
+    --amber-soft:#fbf0dd;
+    --red:#a52a2a;
+    --red-soft:#fbe9e7;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(22,33,29,.06), 0 8px 24px -12px rgba(22,33,29,.18);
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.66;
+    -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+  }
+  h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--brand-2)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--brand-2);
+  }
+  .eyebrow::before{content:"";width:18px;height:2px;background:var(--brand-2);border-radius:2px}
+  .muted{color:var(--ink-2)}
+  .small{font-size:13.5px;line-height:1.6}
+  .tiny{font-size:12px;line-height:1.55;color:var(--ink-3)}
+
+  /* ── header ───────────────────────────────── */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,245,239,.92);
+    backdrop-filter:saturate(140%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .site-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .mark{
+    width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(145deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800;
+  }
+  .brand small{display:block;font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:0}
+  .site-cta{display:flex;align-items:center;gap:10px}
+  @media (max-width:640px){ .brand small{display:none} .site-cta .btn-ghost{display:none} }
+
+  /* ── buttons ──────────────────────────────── */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 22px;border-radius:12px;border:1px solid transparent;
+    font-size:15.5px;font-weight:800;text-decoration:none;cursor:pointer;
+    transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+  .btn-primary:hover{background:var(--brand-2)}
+  .btn-ghost{background:transparent;color:var(--brand);border-color:#c6d5cd}
+  .btn-ghost:hover{background:var(--brand-soft)}
+  .btn-sm{padding:10px 16px;font-size:14px;border-radius:10px}
+
+  /* ── terms hero ───────────────────────────── */
+  .terms-hero{padding:46px 0 30px;border-bottom:1px solid var(--line)}
+  @media (max-width:640px){ .terms-hero{padding:30px 0 22px} }
+  .terms-hero h1{
+    font-size:clamp(25px,3.6vw,38px);
+    font-weight:900;margin:14px 0 14px;letter-spacing:-.035em;
+  }
+  .terms-hero .lede{font-size:16px;color:var(--ink-2);max-width:46em}
+  .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+  @media (max-width:820px){ .quick{grid-template-columns:1fr} }
+  .quick a{
+    display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:13px 15px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:800;
+    box-shadow:0 1px 0 rgba(22,33,29,.03);
+  }
+  .quick a:hover{border-color:#b9d4c8;background:#fbfdfc}
+  .quick a small{display:block;font-size:12px;color:var(--ink-2);font-weight:600;margin-top:3px}
+
+  /* ── layout ───────────────────────────────── */
+  .terms-layout{
+    display:grid;grid-template-columns:216px minmax(0,1fr);gap:30px;
+    align-items:start;padding:34px 0 60px;
+  }
+  @media (max-width:900px){ .terms-layout{grid-template-columns:1fr;gap:16px;padding-top:20px} }
+  .toc{
+    position:sticky;top:78px;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  }
+  .toc b{font-size:11.5px;letter-spacing:.08em;color:var(--brand-2);text-transform:uppercase}
+  .toc ol{margin:8px 0 0;padding-left:20px;display:grid;gap:5px;font-size:13px;line-height:1.5}
+  .toc li::marker{color:var(--ink-3);font-family:var(--mono);font-size:11.5px}
+  .toc a{text-decoration:none;color:var(--ink-2);font-weight:600}
+  .toc a:hover{color:var(--brand-2);text-decoration:underline}
+  @media (max-width:900px){ .toc{position:static} .toc ol{grid-template-columns:1fr 1fr;display:grid;gap:5px 14px} }
+  @media (max-width:520px){ .toc ol{grid-template-columns:1fr} }
+
+  .doc{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:30px 34px 34px;box-shadow:var(--shadow);min-width:0;
+  }
+  @media (max-width:640px){ .doc{padding:22px 16px 24px} }
+  .doc-note{
+    background:var(--brand-soft);border:1px solid #c3ddd1;border-radius:12px;
+    padding:14px 16px;font-size:13px;color:var(--ink-2);margin-bottom:26px;
+  }
+  .doc-note b{color:var(--brand)}
+  .doc h2{
+    font-size:20px;font-weight:900;letter-spacing:-.025em;
+    margin:30px 0 12px;padding-top:28px;border-top:1px solid var(--line);
+    scroll-margin-top:80px;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;
+  }
+  .doc h2:first-of-type{margin-top:0;padding-top:0;border-top:0}
+  .doc h2 .no{
+    flex:0 0 auto;font-size:11.5px;font-family:var(--mono);font-weight:700;
+    color:var(--brand-2);background:var(--brand-soft);padding:3px 9px;border-radius:999px;
+    letter-spacing:0;
+  }
+  @media (max-width:640px){ .doc h2{font-size:18px;margin-top:24px;padding-top:22px} }
+  .doc p{font-size:14.5px;color:var(--ink-2);margin:0 0 10px}
+  .doc p b,.doc li b{color:var(--ink)}
+  .doc ol,.doc ul{margin:0 0 10px;padding-left:20px;font-size:14.5px;color:var(--ink-2)}
+  .doc li{margin-bottom:7px}
+  .doc li::marker{color:var(--ink-3);font-family:var(--mono);font-size:12px}
+  .doc ul ul{margin:7px 0 0;font-size:14px}
+  .doc ul ul li{margin-bottom:5px}
+  .doc a{word-break:break-all}
+  .doc .sub{font-size:13px;color:var(--ink-3);margin:12px 0 6px;font-weight:700}
+  .example{
+    background:var(--paper-2);border-radius:10px;padding:11px 13px;
+    font-size:13px;color:var(--ink-2);margin:4px 0 12px;
+  }
+  .example b{font-family:var(--mono);color:var(--brand-2)}
+  .callout{
+    background:var(--amber-soft);border:1px solid #e8cfa6;border-left:5px solid var(--amber);
+    border-radius:10px;padding:13px 15px;margin:0 0 14px;font-size:13.5px;color:#6b4310;
+  }
+  .callout b{color:#7d4a12}
+
+  /* ── business info table ──────────────────── */
+  table.biz{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 12px}
+  table.biz th,table.biz td{
+    padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;
+  }
+  table.biz th{
+    width:132px;white-space:nowrap;background:var(--paper-2);
+    font-size:12.5px;font-weight:800;color:var(--ink-2);
+  }
+  table.biz td{color:var(--ink-2)}
+  @media (max-width:520px){
+    table.biz th{width:96px;padding:9px 8px;font-size:12px}
+    table.biz td{padding:9px 8px;font-size:13.5px;word-break:break-all}
+  }
+  .ph{
+    display:inline-block;font-size:12.5px;font-weight:700;color:var(--ink-3);
+    border-bottom:1px dashed #bdb6a5;
+  }
+  .placeholder-note{font-size:12px;color:var(--ink-3);margin-top:6px}
+
+  /* ── footer ───────────────────────────────── */
+  footer.site{
+    border-top:1px solid var(--line);background:var(--brand);color:#dfeae5;
+    padding:34px 0 40px;font-size:13px;
+  }
+  footer.site a{color:#cfe6db}
+  footer .f-in{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+  footer .f-brand{font-weight:800;color:#fff;font-size:15px;margin-bottom:6px}
+  footer .f-links{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:14px;font-size:12.5px;font-weight:700}
+  footer .f-links .dot{opacity:.45}
+  footer .f-legal{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:11.5px;color:#a8bdb4}
+
+  @media print{
+    header.site,.quick,footer .f-links,.site-cta{display:none}
+    .terms-layout{grid-template-columns:1fr;padding:0}
+    .toc{display:none}
+    .doc{border:0;box-shadow:none;padding:0}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="index.html" aria-label="청소·시설관리 입찰 주간 브리핑 랜딩으로 돌아가기">
+      <span class="mark" aria-hidden="true">청</span>
+      <span>청소·시설관리 입찰 주간 브리핑
+        <small>이용약관 · 개인정보처리방침</small>
+      </span>
+    </a>
+    <div class="site-cta">
+      <a class="btn btn-ghost btn-sm" href="index.html">← 랜딩으로</a>
+      <a class="btn btn-primary btn-sm" href="index.html#signup">무료 4주 신청</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="terms-hero">
+    <div class="wrap">
+      <span class="eyebrow">약관 및 정책 · 시행일 2026년 12월 19일</span>
+      <h1>이용약관 · 환불규정 · 개인정보처리방침</h1>
+      <p class="lede">
+        청소·시설관리 입찰 주간 브리핑(이하 “서비스”)을 신청하시기 전에 아래 내용을 확인해 주세요.
+        랜딩 페이지에서 약속드린 내용과 똑같이 적용하며, 랜딩에서 안내드린 것보다 이용자에게 불리하게 적용하지 않습니다.
+      </p>
+      <div class="quick">
+        <a href="#trial">첫 4주 무료<small>카드 선등록 없음 · 자동결제 없음</small></a>
+        <a href="#refund">미발행 잔여 주차 일할 환불<small>월 19,000원 · 연 190,000원 · 위약금 없음</small></a>
+        <a href="#copyright">무단 공유·재배포·재판매 금지<small>리포트는 신청한 업체·담당자에게만</small></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap terms-layout">
+
+    <nav class="toc" aria-label="약관 목차">
+      <b>목차</b>
+      <ol>
+        <li><a href="#purpose">목적</a></li>
+        <li><a href="#service">서비스의 성격 및 면책</a></li>
+        <li><a href="#trial">무료 체험</a></li>
+        <li><a href="#subscription">유료 구독 및 결제</a></li>
+        <li><a href="#cancel">해지</a></li>
+        <li><a href="#refund">환불 규정</a></li>
+        <li><a href="#copyright">저작권 · 무단 공유·재배포·재판매 금지</a></li>
+        <li><a href="#privacy">개인정보처리방침</a></li>
+        <li><a href="#business">사업자 정보</a></li>
+        <li><a href="#change">약관의 변경 및 시행</a></li>
+        <li><a href="#dispute">분쟁 해결 및 문의</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc">
+
+      <div class="doc-note">
+        <b>한 줄 요약</b> — ① 첫 4주는 무료이고 카드 정보를 미리 받지 않습니다. ② 유료 구독은 월 19,000원 / 연 190,000원이며,
+        해지 위약금 없이 <b>미발행 잔여 주차를 일할 계산으로 환불</b>합니다. ③ 받으신 리포트는 신청하신 업체·담당자만 이용할 수 있고,
+        <b>무단 공유·재배포·재판매는 금지</b>입니다. ④ 저희는 정보를 정리해 드리는 서비스로, <b>투찰·참가 신청을 대행하지 않고 낙찰을 보장하지 않습니다.</b>
+      </div>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="purpose"><span class="no">제1조</span> 목적</h2>
+      <p>
+        이 약관은 스토어액세스(이하 “서비스 제공자”)가 제공하는 ‘청소·시설관리 입찰 주간 브리핑’ 서비스(이하 “서비스”)의
+        이용 조건과 절차, 유료 구독·해지·환불, 저작물 이용, 개인정보 처리에 관한 사항을 정합니다.
+        서비스를 신청하거나 이용하시는 경우 이 약관에 동의하신 것으로 봅니다.
+      </p>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="service"><span class="no">제2조</span> 서비스의 성격 및 면책</h2>
+      <ol>
+        <li>
+          서비스는 조달청 나라장터에 공개된 입찰공고·사전규격·낙찰정보 등 공개데이터
+          (출처: 조달청 나라장터 공개데이터, 공공누리 제1유형)를 정리·요약하여,
+          신청하신 업종·지역·규모에 맞는 주간 브리핑 리포트와 마감 전 알림을 보내드리는 <b>정보 제공 서비스</b>입니다.
+        </li>
+        <li>
+          서비스 제공자는 <b>입찰 대리, 참가 신청 대행, 투찰 대행, 투찰가·적격심사 자문, 계약 체결 대행을 하지 않습니다.</b>
+          참가 신청과 투찰, 계약은 이용자가 직접 판단하고 진행합니다.
+        </li>
+        <li>
+          서비스는 <b>낙찰·선정을 보장하지 않습니다.</b> 리포트의 ‘예상 낙찰가대’·‘경쟁 강도’ 등은
+          과거 공개데이터를 바탕으로 한 참고용 추정치이며, 실제 낙찰 결과를 예측하거나 보장하지 않습니다.
+        </li>
+        <li>
+          공고의 참가자격, 낙찰하한율, 마감일시, 과업지시서, 정정·취소 여부 등 모든 정보는
+          <b>나라장터 공고 원문과 발주처 확인이 기준</b>입니다. 서비스는 수집 시점의 정보를 바탕으로 하며, 그 뒤 정정·취소·변경될 수 있습니다.
+        </li>
+        <li>
+          서비스는 나라장터에 공개된 공고를 기준으로 하므로, 지자체 자체 공고, 아파트 입찰(K-APT), 교육청 공고 등
+          공개되지 않거나 수집되지 않는 공고가 있습니다. “전국 모든 공고”를 뜻하지 않습니다.
+        </li>
+        <li>
+          조달청 시스템 점검, 공개데이터 제공 중단, 통신 장애, 천재지변 등 서비스 제공자의 통제를 벗어난 사유로
+          리포트가 지연·누락될 수 있습니다. 이 경우 서비스 제공자는 그 사실을 안내하고 보충 발송하거나,
+          발송하지 못한 주차를 제6조에 따라 환불합니다.
+        </li>
+        <li>
+          서비스 제공자는 이용자가 서비스의 정보를 이용해 내린 판단과 그 결과(투찰·계약·손익 등)에 책임을 지지 않습니다.
+          다만 서비스 제공자의 고의 또는 중대한 과실, 관련 법령상 책임은 배제하지 않습니다.
+        </li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="trial"><span class="no">제3조</span> 무료 체험 (첫 4주 무료)</h2>
+      <ol>
+        <li>처음 신청하시는 분께 <b>첫 4주 무료 체험</b>을 드립니다. 무료 기간 동안 매주 리포트와 마감 전 알림을 보내드립니다.</li>
+        <li>
+          무료 체험을 신청하실 때 <b>카드 정보 등 결제 수단을 미리 받지 않으며, 자동결제나 자동 유료 전환을 하지 않습니다.</b>
+        </li>
+        <li>
+          4주 무료 기간이 끝나면 계속 받으실지 한 번 여쭙습니다. 유료 구독은 이용자가 원하실 때만 결제 안내를 통해 시작되며,
+          유료 전환에 응하지 않으시면 추가 결제 없이 발송이 종료되고 수집한 정보는 제8조에 따라 파기합니다.
+        </li>
+        <li>무료 체험은 원칙적으로 신청 업체당 1회 제공합니다.</li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="subscription"><span class="no">제4조</span> 유료 구독 및 결제</h2>
+      <ol>
+        <li>
+          유료 구독 요금은 <b>월 구독 19,000원</b>(1개월), <b>연 구독 190,000원</b>(1년, 2개월분 할인)입니다.
+          실제 결제 금액과 결제 기간은 결제 전에 결제 화면·안내에서 다시 확인하실 수 있습니다.
+        </li>
+        <li>유료 구독은 이용자가 결제에 동의한 시점부터 시작되며, 선택하신 결제 주기(월 또는 연) 단위로 선결제합니다.</li>
+        <li>
+          갱신 방식(자동 갱신 여부, 결제일, 결제 수단)은 유료 전환 시 결제 화면에서 안내드리며, 이용자가 동의한 방식으로만 결제합니다.
+          자동 갱신에 동의하신 경우에도 언제든지 해지할 수 있으며 위약금은 없습니다.
+        </li>
+        <li>
+          서비스 제공자는 가격을 변경할 때 시행일 최소 30일 전에 랜딩 페이지에 공지하고 이메일·카카오톡 등으로 안내합니다.
+          변경 전에 이미 결제하신 기간에는 변경된 가격을 소급해 적용하지 않습니다.
+        </li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="cancel"><span class="no">제5조</span> 해지</h2>
+      <ol>
+        <li>
+          이용자는 언제든지 해지하실 수 있습니다. <b>리포트에 회신</b>하거나, 문의 메일(<a href="mailto:hsungpyo17@gmail.com">hsungpyo17@gmail.com</a>)
+          또는 랜딩 페이지의 신청 폼으로 해지를 요청하시면 됩니다.
+        </li>
+        <li>
+          <b>해지 위약금은 없습니다.</b> 해지 요청이 접수된 날에 처리하며, 접수한 날 이후 발송 예정인 회차부터 리포트 발송을 중단합니다.
+        </li>
+        <li>
+          해지 시 수집한 업체명·업종·지역·규모·연락처는 제8조에 따라 즉시 파기합니다.
+          다만 결제가 있었던 경우 법령에 따라 보관해야 하는 거래 기록은 해당 기간 동안 분리 보관합니다.
+        </li>
+        <li>서비스 제공자 사정으로 발송이 중단되는 경우에도 미발행 잔여 주차를 제6조에 따라 환불합니다.</li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="refund"><span class="no">제6조</span> 환불 규정</h2>
+      <ol>
+        <li>무료 체험 기간에는 결제가 없으므로 환불할 금액이 없습니다.</li>
+        <li>
+          유료 구독을 해지하시면 해지 요청일을 기준으로 아직 발송되지 않은 잔여 주차(이하 “미발행분”)를
+          <b>전액 일할 계산하여 환불</b>하며, <b>별도의 위약금이나 수수료를 받지 않습니다.</b> 월 구독과 연 구독에 같은 기준을 적용합니다.
+        </li>
+        <li>
+          환불 금액은 결제 금액을 해당 결제 기간의 전체 일수로 나눈 1일 금액에, 해지 요청일 다음 날부터 결제 기간이 끝나는 날까지 남은 일수를 곱하여 계산합니다.
+          <div class="example">
+            예시: 월 19,000원(30일 기준) 구독을 시작하고 7일째 되는 날 해지하면, 남은 23일분에 해당하는 금액
+            (<b>19,000원 × 23/30 ≈ 14,567원</b>)을 환불합니다.
+          </div>
+        </li>
+        <li>
+          「전자상거래 등에서의 소비자보호에 관한 법률」 제17조에 따라, <b>이미 발송이 완료된 주차의 브리핑 리포트(디지털 콘텐츠)는
+          제공이 시작·완료된 부분으로 보아 환불 대상에서 제외</b>됩니다. 아직 발송되지 않은 <b>미발행분만 환불</b>합니다.
+        </li>
+        <li>
+          발송 예정이었으나 서비스 제공자 사정으로 발송되지 못한 주차, 오류·누락이 확인된 주차는 발송을 완료한 것으로 보지 않습니다.
+          보충 발송하거나 해당 주차분을 환불합니다.
+        </li>
+        <li>
+          이용자가 입력한 연락처(이메일·카카오톡 ID)의 오류, 수신 거부 등 이용자 사정으로 리포트를 받지 못한 경우에는 발송을 완료한 것으로 봅니다.
+          다만 연락처를 정정해 주시면 다음 발송부터 정상적으로 보내드립니다.
+        </li>
+        <li>환불은 해지 요청을 받은 날부터 <b>3영업일 이내</b>에 결제하신 수단으로 지급합니다. 결제 수단의 사정으로 환불이 지연되는 경우 미리 안내드립니다.</li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="copyright"><span class="no">제7조</span> 저작권 및 무단 공유·재배포·재판매 금지</h2>
+      <ol>
+        <li>
+          서비스가 발송하는 무료·유료 브리핑 리포트(공고 선별·요약, 예상 낙찰가대·경쟁 강도 분석, 표와 편집 구성 등)와
+          랜딩 페이지·홍보물에 담긴 편집물에 대한 저작권은 서비스 제공자에게 있습니다.
+          다만 리포트에 담긴 나라장터 공개데이터 원본 자체는 조달청 공공누리 제1유형 조건에 따라 이용할 수 있습니다.
+        </li>
+        <li>
+          이용자는 서비스로 받은 리포트를 <b>신청하신 업체(입찰 담당자)의 업무 목적</b>으로만 이용할 수 있습니다.
+          다음 행위는 무료·유료 구분 없이 <b>금지</b>합니다.
+          <ul>
+            <li>리포트의 전부 또는 상당 부분을 제3자에게 <b>복제·전송·공유·게시</b>하는 행위(단톡방, 커뮤니티·카페, SNS, 블로그, 유튜브, 오픈채팅 등 포함)</li>
+            <li>리포트의 <b>재배포·재판매·양도·대여·교환</b>, 또는 리포트를 바탕으로 한 2차 저작물을 만들어 상업적으로 이용하는 행위</li>
+            <li>회원이 아닌 제3자에게 유료 서비스를 대신 이용하게 하거나, 여러 업체가 한 구독을 나누어 함께 쓰는 행위</li>
+            <li>리포트에 표시된 수신자(업체명·담당자명)나 발송 주차 등 <b>식별 표기를 삭제·변조</b>해 유포하는 행위</li>
+            <li>자동 전송·스크랩 등으로 리포트를 다른 사람에게 대량 전달하는 행위</li>
+          </ul>
+        </li>
+        <li>
+          같은 업체(법인·개인사업자)에 속한 임직원이 업무를 위해 리포트를 내부에서 공유하는 것,
+          또는 공고 정보를 소개하면서 출처를 “청소·시설관리 입찰 주간 브리핑”으로 밝히고 일부를 인용하는 것은 허용합니다.
+        </li>
+        <li>
+          리포트에는 신청하신 업체명(또는 담당자명), 발송 주차 등 수신자를 확인할 수 있는 <b>식별 표기가 포함될 수 있습니다.</b>
+          이는 무단 공유·재배포를 확인하기 위한 것입니다.
+        </li>
+        <li>
+          위 금지 행위가 확인되면 서비스 제공자는 별도 통지 없이 <b>서비스 이용을 제한·정지하거나 구독을 해지</b>할 수 있고,
+          위반으로 발생한 손해의 배상을 청구할 수 있습니다. 위반자는 저작권법, 부정경쟁방지 및 영업비밀보호에 관한 법률 등
+          관련 법령에 따라 <b>민사상·형사상 책임</b>을 질 수 있습니다.
+        </li>
+        <li>리포트의 무단 유포를 발견하신 경우 문의 메일(<a href="mailto:hsungpyo17@gmail.com">hsungpyo17@gmail.com</a>)로 알려주시면 확인 후 조치하겠습니다.</li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="privacy"><span class="no">제8조</span> 개인정보처리방침</h2>
+      <p>서비스 제공자는 「개인정보 보호법」 등 관련 법령에 따라 이용자의 개인정보를 다음과 같이 처리합니다.</p>
+
+      <p class="sub">1. 수집하는 개인정보 항목</p>
+      <ul>
+        <li><b>필수</b>: 업체명(또는 담당자명), 주력 업종, 주 활동 지역(시·군·구), 회사 규모(상시 인원), 받으실 곳(이메일 주소 또는 카카오톡 ID)</li>
+        <li><b>선택</b>: 신청 폼에 이용자가 자발적으로 적은 내용(예: 희망 지역)</li>
+        <li><b>자동으로 생성·수집될 수 있는 정보</b>: 접속 기록(방문 일시, 기기·브라우저 정보, IP 주소 등). 신청 접수에는 Google Forms, 메일 발송에는 Gmail을 이용하며, 이 과정에서 정보가 해당 서비스의 서버에 저장될 수 있습니다.</li>
+        <li><b>수집하지 않는 정보</b>: 주민등록번호, 사업자등록번호, 자본금 등은 받지 않습니다.</li>
+      </ul>
+
+      <p class="sub">2. 개인정보의 수집 방법</p>
+      <ul>
+        <li>랜딩 페이지의 신청 폼(Google Forms), 이메일·카카오톡 회신</li>
+      </ul>
+
+      <p class="sub">3. 개인정보의 이용 목적</p>
+      <ul>
+        <li>신청하신 업종·지역·규모에 맞춘 <b>주간 브리핑 리포트 발송</b></li>
+        <li><b>마감 임박(D-1) 알림</b>, 정정·취소 알림 발송</li>
+        <li>무료 체험 종료·유료 전환 안내, 해지·문의 응대</li>
+        <li>서비스 운영과 품질 개선을 위한 통계 분석(개인을 식별할 수 없는 형태)</li>
+        <li>동의 없이 광고성 문자·전화를 보내지 않습니다.</li>
+      </ul>
+
+      <p class="sub">4. 개인정보의 제3자 제공</p>
+      <ul>
+        <li>수집한 개인정보를 <b>제3자에게 제공하지 않습니다.</b> 법령에 따라 제공이 요구되는 경우에는 관련 절차에 따릅니다.</li>
+      </ul>
+
+      <p class="sub">5. 처리 위탁 및 이용하는 서비스</p>
+      <ul>
+        <li>신청 접수에 Google Forms, 이메일 발송에 Gmail을 이용하며, 해당 서비스 제공자(Google LLC)의 서버에 정보가 저장될 수 있습니다. 서비스 제공자는 이 목적 외로 개인정보를 이용하지 않습니다.</li>
+      </ul>
+
+      <p class="sub">6. 개인정보의 보유 기간 및 파기</p>
+      <ul>
+        <li><b>보유 기간</b>: 무료 체험 기간 또는 유료 구독 기간 동안 보유합니다.</li>
+        <li><b>파기 시점</b>: <b>해지·동의 철회 요청 시 즉시 파기</b>합니다. 무료 체험을 유료로 전환하지 않고 종료한 경우, 또는 이용 목적을 달성한 경우에도 지체 없이 파기합니다.</li>
+        <li><b>파기 방법</b>: 전자적 파일은 복구할 수 없도록 삭제합니다.</li>
+        <li>
+          다만 결제가 있었던 경우 「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조에 따라
+          계약 또는 청약철회 등에 관한 기록 5년, 대금결제·재화 등의 공급에 관한 기록 5년,
+          소비자 불만 또는 분쟁처리에 관한 기록 3년 동안 분리 보관한 뒤 파기합니다.
+        </li>
+      </ul>
+
+      <p class="sub">7. 이용자의 권리와 행사 방법</p>
+      <ul>
+        <li>이용자는 언제든지 자신의 개인정보를 조회·정정·삭제하거나 처리 정지를 요청할 수 있고, 수집·이용 동의를 철회(해지)할 수 있습니다.</li>
+        <li>요청은 문의 메일 또는 랜딩 페이지의 신청 폼으로 하시면 지체 없이 처리합니다.</li>
+      </ul>
+
+      <p class="sub">8. 랜딩 페이지의 임시 저장</p>
+      <ul>
+        <li>
+          랜딩 페이지는 새로고침에 대비해 입력하신 업종·지역·규모만 브라우저(localStorage)에 임시 저장하며,
+          업체명과 연락처는 브라우저에 저장하지 않습니다. 신청 전송이 끝나면 임시 저장도 삭제합니다.
+        </li>
+      </ul>
+
+      <p class="sub">9. 만 14세 미만 아동의 개인정보</p>
+      <ul>
+        <li>서비스는 사업자를 대상으로 하며, 만 14세 미만 아동의 개인정보를 수집하지 않습니다.</li>
+      </ul>
+
+      <p class="sub">10. 개인정보 보호책임자 및 문의처</p>
+      <ul>
+        <li>개인정보 보호책임자: 대표 홍성표</li>
+        <li>문의처: 이메일 <a href="mailto:hsungpyo17@gmail.com">hsungpyo17@gmail.com</a> · 랜딩 페이지의 신청 폼</li>
+      </ul>
+
+      <p class="sub">11. 권익 침해 구제</p>
+      <ul>
+        <li>
+          개인정보 침해로 고민이 있으시면 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118) 또는
+          개인정보 분쟁조정위원회(1833-6972)에 상담·조정을 신청할 수 있습니다.
+        </li>
+      </ul>
+
+      <p class="sub">12. 방침의 변경</p>
+      <ul>
+        <li>이 방침의 내용이 바뀌면 시행 최소 7일 전에 랜딩 페이지에 공지합니다.</li>
+      </ul>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="business"><span class="no">제9조</span> 사업자 정보</h2>
+      <p>본 서비스는 아래 사업자가 운영합니다.</p>
+      <table class="biz">
+        <tbody>
+          <tr><th scope="row">상호</th><td>스토어액세스</td></tr>
+          <tr><th scope="row">대표자</th><td>홍성표</td></tr>
+          <tr><th scope="row">사업자등록번호</th><td><!-- [사업자 정보 자리] 사업자등록증 발급 후 확정된 사업자등록번호로 교체 --><span class="ph">발급 후 기재 예정</span></td></tr>
+          <tr><th scope="row">문의처</th><td>이메일 <a href="mailto:hsungpyo17@gmail.com">hsungpyo17@gmail.com</a> · 랜딩 페이지의 신청 폼</td></tr>
+        </tbody>
+      </table>
+      <p class="placeholder-note">
+        ※ 사업자 정보 자리표시자: 스토어액세스(대표 홍성표) · 사업자등록번호 발급 후 기재 예정.
+        사업자등록번호가 발급되면 이 영역에 확정 정보(사업자등록번호, 사업장 주소 등 법령상 표시 의무 정보)를 반영합니다.
+      </p>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="change"><span class="no">제10조</span> 약관의 변경 및 시행</h2>
+      <ol>
+        <li>이 약관은 <b>2026년 12월 19일</b>부터 적용됩니다.</li>
+        <li>
+          서비스 제공자는 필요에 따라 이 약관을 변경할 수 있습니다. 변경할 때에는 시행일 7일 전까지 랜딩 페이지에 공지하고,
+          이용자에게 불리한 변경은 시행일 30일 전까지 이메일·카카오톡 등으로 안내합니다.
+        </li>
+        <li>변경에 동의하지 않으시는 경우 시행일 전에 해지하실 수 있으며, 이 경우 미발행 잔여 주차는 제6조에 따라 환불합니다.</li>
+        <li>
+          이 약관에 정하지 않은 사항은 「전자상거래 등에서의 소비자보호에 관한 법률」, 「개인정보 보호법」, 「소비자기본법」,
+          「약관의 규제에 관한 법률」 등 관련 법령과 거래 관행에 따릅니다.
+        </li>
+      </ol>
+
+      <!-- ─────────────────────────────────────── -->
+      <h2 id="dispute"><span class="no">제11조</span> 분쟁 해결 및 문의</h2>
+      <ol>
+        <li>
+          서비스 이용과 관련한 문의·불만·해지·환불 요청은 리포트 회신, 문의 메일(<a href="mailto:hsungpyo17@gmail.com">hsungpyo17@gmail.com</a>),
+          랜딩 페이지의 신청 폼으로 접수할 수 있으며, 서비스 제공자는 <b>영업일 기준 1일 이내</b>에 답변드립니다.
+        </li>
+        <li>
+          서비스 이용과 관련해 분쟁이 생기면 서비스 제공자와 이용자는 상호 협의로 해결합니다. 협의가 되지 않으면
+          「소비자기본법」에 따른 한국소비자원 또는 소비자분쟁조정위원회에 조정을 신청하거나, 관계 법령에 따른 관할 법원에 소송을 제기할 수 있습니다.
+        </li>
+        <li>이 약관은 대한민국 법령을 적용합니다.</li>
+      </ol>
+
+      <div class="callout" style="margin-top:26px">
+        <b>부칙</b> — 이 약관은 2026년 12월 19일부터 시행합니다. 사업자등록번호 등 사업자 정보가 확정되면 제9조에 반영하여 다시 안내드립니다.
+      </div>
+
+    </article>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-in">
+      <div>
+        <div class="f-brand">청소·시설관리 입찰 주간 브리핑</div>
+        <div>나라장터 청소·미화·시설관리·방역 공고를 우리 지역·면허 기준으로 정리합니다.</div>
+      </div>
+      <div>
+        <div style="font-weight:800;color:#fff;margin-bottom:6px">문의·해지</div>
+        <div>메일 <a href="mailto:hsungpyo17@gmail.com">hsungpyo17@gmail.com</a> · <a href="index.html#signup">신청 폼</a></div>
+        <div>회신 한 통이면 위약금 없이 해지됩니다.</div>
+      </div>
+    </div>
+    <div class="f-links">
+      <a href="index.html">← 랜딩 페이지</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <a href="terms.html">이용약관</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <a href="terms.html#refund">환불규정</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <a href="terms.html#privacy">개인정보처리방침</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <a href="index.html#signup">무료 4주 신청</a>
+    </div>
+    <div class="f-legal">
+      출처: 조달청 나라장터 공개데이터 (공공누리 제1유형) — 공개데이터를 정리·요약해 제공합니다.<br>
+      저희는 정보를 정리해 드리는 서비스입니다. 참가 신청·투찰·계약(입찰 대리)을 대신하지 않고, 투찰가 자문·낙찰 보장을 하지 않습니다.
+      모든 금액과 자격은 공고 원문 확인이 기준이며, 수집 시점의 정보는 정정·취소될 수 있습니다.<br>
+      브리핑 리포트의 무단 공유·재배포·재판매를 금지합니다. · © 2026 청소·시설관리 입찰 브리핑
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
